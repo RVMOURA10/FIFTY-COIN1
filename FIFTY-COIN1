@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>$FIFTY | 50% Meme • 50% Tax • 100% Chaos</title>
+  <meta name="description" content="$FIFTY – the meme coin born from political satire. 50% Meme • 50% Tax • 100% Chaos. Launched on Pump.fun." />
+  <meta property="og:title" content="$FIFTY | 50% Meme • 50% Tax • 100% Chaos" />
+  <meta property="og:description" content="Trump vs Lula… but make it crypto. Join the $FIFTY chaos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="Trump_e_Brasileiro_50_de_Surpresa.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0d0f12; --card:#141820; --text:#eef2f7; --muted:#a9b0bb; --primary:#ff2a3d; --accent:#17c964; --ring:#ffffff20;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header.hero{position:relative;overflow:hidden;border-bottom:1px solid #1f2530}
+    .hero-inner{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;padding:48px 0}
+    .logo{width:88px;height:88px;border-radius:50%;background:#1f2530;display:grid;place-items:center;box-shadow:0 0 0 6px var(--ring)}
+    .logo img{max-width:72px;max-height:72px}
+    h1{font-size:clamp(32px,5vw,58px);line-height:1.05;margin:8px 0 8px}
+    .tag{display:inline-flex;gap:10px;align-items:center;padding:8px 14px;border-radius:999px;background:#19202a;border:1px solid #223042;color:var(--muted);font-weight:600}
+    .tag b{color:var(--accent)}
+    p.lead{font-size:clamp(16px,2vw,20px);color:var(--muted);margin:12px 0 20px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+    .btn{padding:14px 18px;border-radius:12px;border:1px solid #2a3240;background:#1c2330;color:var(--text);font-weight:700;transition:.2s;display:inline-flex;gap:10px;align-items:center}
+    .btn.primary{background:var(--primary);border-color:transparent;color:#fff}
+    .btn.primary:hover{filter:brightness(1.08)}
+    .btn:hover{transform:translateY(-2px)}
+    .hero-art{border-radius:16px;overflow:hidden;border:1px solid #222a36;background:#0f131a}
+    .hero-art img{width:100%;height:auto;display:block}
+
+    section{padding:52px 0;border-bottom:1px solid #1f2530}
+    .card{background:var(--card);border:1px solid #1f2530;border-radius:16px;padding:22px}
+
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+
+    .kpi{background:#10151d;border:1px dashed #253042;border-radius:14px;padding:18px;text-align:center}
+    .kpi h3{margin:6px 0 0;font-size:22px}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+
+    footer{padding:36px 0;color:var(--muted);font-size:14px}
+
+    @media (max-width: 900px){
+      .hero-inner{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="logo" aria-label="$FIFTY logo">
+          <img src="Trump_e_Brasileiro_50_de_Surpresa.png" alt="$FIFTY logo placeholder" />
+        </div>
+        <h1>$FIFTY — Trump taxes Lula (but make it crypto)</h1>
+        <span class="tag">50% Meme • 50% Tax • <b>100% Chaos</b></span>
+        <p class="lead">Political satire meets degenerate finance. From 🇧🇷 to 🇺🇸, one meme to tax them all. Launched on <b>Pump.fun</b>. Not serious. Very funny. Potentially moon-ish. 🚀</p>
+        <div class="cta">
+          <a class="btn primary" href="INSERT_PUMPFUN_URL" target="_blank" rel="noopener">Buy on Pump.fun</a>
+          <a class="btn" href="INSERT_TWITTER_URL" target="_blank" rel="noopener">Twitter</a>
+          <a class="btn" href="INSERT_TELEGRAM_URL" target="_blank" rel="noopener">Telegram</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="Trump_e_Brasileiro_50_de_Surpresa.png" alt="Trump vs Lula hero art" />
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <div class="grid-3">
+        <div class="kpi"><div class="mono">CHAIN</div><h3>SOLANA</h3></div>
+        <div class="kpi"><div class="mono">TICKER</div><h3>$FIFTY</h3></div>
+        <div class="kpi"><div class="mono">LAUNCH</div><h3>Pump.fun</h3></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="grid-2">
+        <div class="card">
+          <h2>About $FIFTY</h2>
+          <p>
+            $FIFTY is a culture coin born from the eternal debate: taxes, inflation, and who gets the last laugh. 
+            We turned the punchline into a token — and the community into the show. No promises, no roadmap carved in stone, only memes and momentum.
+          </p>
+          <ul>
+            <li>Satire-first. Community-powered.</li>
+            <li>Zero utility (on purpose). Infinite memes (also on purpose).</li>
+            <li>Do not expect 100%. We only do 50% — twice.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Official Contract</h2>
+          <p class="mono" id="contract">INSERT_CONTRACT_ADDRESS</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+            <a class="btn" href="https://solscan.io/token/INSERT_CONTRACT_ADDRESS" target="_blank" rel="noopener">View on Solscan</a>
+            <a class="btn" href="https://dexscreener.com/solana/INSERT_CONTRACT_ADDRESS" target="_blank" rel="noopener">Dexscreener</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="card">
+        <h2>How to Buy</h2>
+        <ol>
+          <li>Install a Solana wallet (Phantom or Solflare).</li>
+          <li>Fund it with SOL.</li>
+          <li>Open <b>Pump.fun</b> and search for <b>$FIFTY</b> or paste the contract.</li>
+          <li>Buy, meme, post a screenshot, and tag us on Twitter.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section>
+      <div class="grid-2">
+        <div class="card">
+          <h2>Join the Community</h2>
+          <p>We’re 50% memes, 50% money, and 100% loud. Follow below and bring your best shitposts:</p>
+          <div class="cta">
+            <a class="btn" href="INSERT_TWITTER_URL" target="_blank" rel="noopener">Follow on Twitter</a>
+            <a class="btn" href="INSERT_TELEGRAM_URL" target="_blank" rel="noopener">Join Telegram</a>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Brand Kit</h2>
+          <p>Need assets for memes? Grab the logo and hero art:</p>
+          <div class="cta">
+            <a class="btn" href="Trump_e_Brasileiro_50_de_Surpresa.png" target="_blank" rel="noopener">Download Logo</a>
+            <a class="btn" href="Trump_e_Brasileiro_50_de_Surpresa.png" target="_blank" rel="noopener">Download Hero</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="card">
+        <h2>Listings</h2>
+        <p>
+          $FIFTY será listado em breve na <b>Raydium DEX</b>, <b>CoinMarketCap</b> e outras grandes <b>CEX</b>. 🚀
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="card">
+        <h2>Disclaimer</h2>
+        <p>
+          This project is satire and for entertainment only. Nothing here is financial advice. 
+          $FIFTY has no intrinsic value, revenue, or expectation of profit. Do your own research. Enjoy responsibly.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center">
+        <div>© <span id="year"></span> $FIFTY • 50% Meme • 50% Tax • 100% Chaos</div>
+        <div style="opacity:.7">Made with ❤️ by degen internet</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
